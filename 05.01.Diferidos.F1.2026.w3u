@@ -30,15 +30,15 @@
     {
       "name": "F1 2026 R23 QATAR [Circuito de Losail]",
       "info": "[29.Noviembre.26]",
-      "image": "ttps://i.postimg.cc/50xS9Cqd/Bandera-Qatar.jpg",
+      "image": "https://i.postimg.cc/50xS9Cqd/Bandera-Qatar.jpg",
       "imageScale": "",
       "stations": 
       [
         {
           "name": "Carrera",
           "info": "[]",
-          "image": "ttps://i.postimg.cc/50xS9Cqd/Bandera-Qatar.jpg",
-          "url": "",
+          "image": "https://i.postimg.cc/50xS9Cqd/Bandera-Qatar.jpg",
+          "url": "https://pixeldrain.com/u/sDZChjz7",
           "userAgent":"PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
           "isHost": "true",
           "embed": "true",
