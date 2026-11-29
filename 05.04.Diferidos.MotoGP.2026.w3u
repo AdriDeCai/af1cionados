@@ -1923,7 +1923,7 @@
         },
         {
         "name": "Carrera Moto3",
-        "info": "[29-03-2026]",
+        "info": "[29-11-2026]",
         "image": "https://i.postimg.cc/1zXzZJZF/moto3.png",
         "url": "https://bysejikuar.com/e/fa5wv4zf50qg",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
@@ -1935,7 +1935,7 @@
         },
         {
         "name": "Carrera Moto2",
-        "info": "[29-03-2026]",
+        "info": "[29-11-2026]",
         "image": "https://i.postimg.cc/kgpmWCkV/moto2.png",
         "url": "https://bysejikuar.com/e/2yakdeo04ygf",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
@@ -1947,7 +1947,7 @@
         },
         {
         "name": "Carrera MotoGP",
-        "info": "[29-03-2026]",
+        "info": "[29-11-2026]",
         "image": "https://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
         "url": "https://bysejikuar.com/e/gipgtxeqfxho",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
@@ -1959,9 +1959,9 @@
         },
         {
         "name": "Post MotoGP",
-        "info": "[29-03-2026]",
-        "image": "ttps://i.postimg.cc/Wzg3Hzcf/motogp-sprint.png",
-        "url": "",
+        "info": "[29-11-2026]",
+        "image": "https://i.postimg.cc/Wzg3Hzcf/motogp-sprint.png",
+        "url": "https://bysejikuar.com/d/sc3pog1zo99v",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
   		"embed": "true",
   		"referer": "",
@@ -1970,8 +1970,20 @@
   		"import": false
         },
 	    {
+        "name": "Gala FIM MotoGP Awards 2026",
+        "info": "[29-11-2026]",
+        "image": "https://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
+        "url": "https://bysejikuar.com/d/hl0wtsvm11q7",
+  		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
+  		"embed": "true",
+  		"referer": "",
+  		"isHost": "true",
+  		"online": "true",
+  		"import": false
+	    },
+	    {
         "name": "Codigo MotoGP",
-        "info": "[30-03-2026]",
+        "info": "[30-11-2026]",
         "image": "ttps://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
         "url": "",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
