@@ -1961,7 +1961,7 @@
         "name": "Post MotoGP",
         "info": "[29-11-2026]",
         "image": "https://i.postimg.cc/Wzg3Hzcf/motogp-sprint.png",
-        "url": "https://bysejikuar.com/d/sc3pog1zo99v",
+        "url": "https://bysejikuar.com/e/sc3pog1zo99v",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
   		"embed": "true",
   		"referer": "",
@@ -1973,7 +1973,7 @@
         "name": "Gala FIM MotoGP Awards 2026",
         "info": "[29-11-2026]",
         "image": "https://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
-        "url": "https://bysejikuar.com/d/hl0wtsvm11q7",
+        "url": "https://bysejikuar.com/e/hl0wtsvm11q7",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
   		"embed": "true",
   		"referer": "",
@@ -1984,8 +1984,8 @@
 	    {
         "name": "Codigo MotoGP",
         "info": "[30-11-2026]",
-        "image": "ttps://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
-        "url": "",
+        "image": "https://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
+        "url": "https://bysejikuar.com/e/09gmfsoqp1i1/22-código-motogp-valencia-es",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
   		"embed": "true",
   		"referer": "",
@@ -1995,19 +1995,18 @@
 	    }
       ]
     },
-
    {
-      "name": " - ()",
-      "image": "",
+      "name": "Gala MotoGP 2026 - Test Valencia 2026 ()",
+      "image": "https://i.postimg.cc/kgPyLF4D/Gala-motogp-2026.jpg",
       "imageScale": "",
       "info": "[ROUND 22]",
       "stations": 
       [
         {
-        "name": "Sprint MotoGP",
-        "info": "[28-03-2026]",
-        "image": "ttps://i.postimg.cc/Wzg3Hzcf/motogp-sprint.png",
-        "url": "",
+        "name": "Gala MotoGP 2026",
+        "info": "[30-11-2026]",
+        "image": "https://i.postimg.cc/kgPyLF4D/Gala-motogp-2026.jpg",
+        "url": "https://bysejikuar.com/e/1097vk8ibsbd/gala-fim-motogp-awards-2026-es",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
   		"embed": "true",
   		"referer": "",
@@ -2016,10 +2015,10 @@
   		"import": false
         },
         {
-        "name": "Carrera Moto3",
-        "info": "[29-03-2026]",
-        "image": "ttps://i.postimg.cc/1zXzZJZF/moto3.png",
-        "url": "",
+        "name": "Test Valencia 2026 (Sesion Mañana)",
+        "info": "[30-11-2026]",
+        "image": "https://i.postimg.cc/mkFQ5tWd/Test-motogp-valencia-2026.jpg",
+        "url": "https://bysejikuar.com/e/0982hx8cd6o3/valencia-motogp-official-test-2027-mañana-es",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
   		"embed": "true",
   		"referer": "",
@@ -2028,53 +2027,17 @@
   		"import": false
         },
         {
-        "name": "Carrera Moto2",
-        "info": "[29-03-2026]",
-        "image": "ttps://i.postimg.cc/kgpmWCkV/moto2.png",
-        "url": "",
+        "name": "Test Valencia 2026 (Sesion Tarde)",
+        "info": "[30-11-2026]",
+        "image": "https://i.postimg.cc/mkFQ5tWd/Test-motogp-valencia-2026.jpg",
+        "url": "https://bysejikuar.com/e/gpazx6xa9q34/valencia-motogp-official-test-2027-tarde-es",
   		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
   		"embed": "true",
   		"referer": "",
   		"isHost": "true",
   		"online": "true",
   		"import": false
-        },
-        {
-        "name": "Carrera MotoGP",
-        "info": "[29-03-2026]",
-        "image": "ttps://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
-        "url": "",
-  		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
-  		"embed": "true",
-  		"referer": "",
-  		"isHost": "true",
-  		"online": "true",
-  		"import": false
-        },
-        {
-        "name": "Post MotoGP",
-        "info": "[29-03-2026]",
-        "image": "ttps://i.postimg.cc/Wzg3Hzcf/motogp-sprint.png",
-        "url": "",
-  		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
-  		"embed": "true",
-  		"referer": "",
-  		"isHost": "true",
-  		"online": "true",
-  		"import": false
-        },
-	    {
-        "name": "Codigo MotoGP",
-        "info": "[30-03-2026]",
-        "image": "ttps://i.postimg.cc/Y0MKtCmP/motogp-logo.png",
-        "url": "",
-  		"userAgent": "PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
-  		"embed": "true",
-  		"referer": "",
-  		"isHost": "true",
-  		"online": "true",
-  		"import": false
-	    }
+        }
       ]
     }
 
