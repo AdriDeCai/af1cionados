@@ -7,7 +7,13 @@
   "info": "Lista recopilada de Ids. bY. Lukas",
   "groups": 
         [
-
+        {
+         "name": "Mister Voluntos",
+         "info": "[Opcion 1]",
+         "image": "https://i.postimg.cc/sfJDzS8T/Voluntos.png",
+         "url": "https://t3mpl4ri05.stark8.workers.dev/Mister.Voluntos.w3u",
+         "import": false
+        },
         {
         "name": "        ᗩᑕᗴᔕ丅ᖇᗴᗩᗰ",
         "image": "https://i.postimg.cc/zB542C4n/logo10-31-152030.png",
